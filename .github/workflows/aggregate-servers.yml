@@ -1,0 +1,43 @@
+name: Aggregate Free VPN Servers
+
+on:
+  schedule:
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  aggregate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run unit tests
+        run: python -m unittest discover -s aggregator/tests -v
+
+      - name: Aggregate & health-check servers
+        run: python aggregator/main.py --sources aggregator/sources.json --output-dir public --timeout 2.5
+
+      - name: Verify generated JSON feed
+        run: |
+          python -c "import json; d=json.load(open('public/servers.json')); print('Total:', d['total'], 'Protocols:', d['protocols']); assert d['total'] > 0, 'Empty server feed!'"
+
+      - name: Commit updated server feeds
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/servers.json public/servers_singbox.json public/servers_vpngate.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(feed): update aggregated VPN servers [skip ci]"
+            git push
+          fi

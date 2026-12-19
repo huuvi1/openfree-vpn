@@ -1,0 +1,66 @@
+name: Build Android APK & AAB
+
+on:
+  push:
+    branches: [ main, master ]
+    paths:
+      - "android-app/**"
+      - ".github/workflows/build-android.yml"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: android-app
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.10.2"
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Fetch official sing-box libbox.aar
+        working-directory: .
+        run: bash scripts/fetch-libbox.sh || echo "::warning::Could not download libbox.aar automatically; building without bundled libbox."
+
+      - name: Build Debug APK & Release AAB
+        run: gradle assembleDebug bundleRelease --no-daemon --stacktrace
+
+      - name: Check 16 KB ELF alignment on arm64-v8a native libs
+        run: |
+          APK=$(find app/build/outputs/apk/debug -name "*.apk" | head -n 1)
+          if [ -n "$APK" ]; then
+            mkdir -p /tmp/apk_check
+            unzip -o "$APK" "lib/arm64-v8a/*.so" -d /tmp/apk_check || true
+            for so in /tmp/apk_check/lib/arm64-v8a/*.so; do
+              [ -f "$so" ] || continue
+              echo "Checking $so"
+              readelf -l "$so" | grep -E "LOAD|Align" || true
+            done
+          fi
+
+      - name: Upload Debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: openfreevpn-debug-apk
+          path: android-app/app/build/outputs/apk/debug/*.apk
+
+      - name: Upload Play Store Release AAB (unsigned)
+        uses: actions/upload-artifact@v4
+        with:
+          name: openfreevpn-release-aab
+          path: android-app/app/build/outputs/bundle/release/*.aab

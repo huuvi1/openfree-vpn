@@ -1,0 +1,1980 @@
+{
+  "version": 1,
+  "feed": "singbox",
+  "generated_at": "2026-12-19T14:31:40Z",
+  "total": 71,
+  "protocols": {
+    "hysteria2": 14,
+    "shadowsocks": 29,
+    "vless": 15,
+    "vmess": 13
+  },
+  "servers": [
+    {
+      "id": "db0dd0040b29e625",
+      "name": "🇺🇸US-188.208.51.18-0281",
+      "protocol": "shadowsocks",
+      "host": "188.208.51.18",
+      "port": 19999,
+      "country_code": "US",
+      "country_name": "United States",
+      "latency_ms": 177,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "188.208.51.18",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.208.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-188.208.51.18-0281",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "51be86b021bb769c",
+      "name": "🇺🇸US-137.184.89.151-0165",
+      "protocol": "shadowsocks",
+      "host": "137.184.89.151",
+      "port": 19999,
+      "country_code": "US",
+      "country_name": "United States",
+      "latency_ms": 181,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "137.184.89.151",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@137.184.89.151:19999#%F0%9F%87%BA%F0%9F%87%B8US-137.184.89.151-0165",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "599bf5ad06ba54f8",
+      "name": "YFZ 590 @Outline_Vpn",
+      "protocol": "vless",
+      "host": "38.145.220.193",
+      "port": 443,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 184,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vless",
+        "tag": "proxy",
+        "server": "38.145.220.193",
+        "server_port": 443,
+        "uuid": "07a4351f-f5c8-4739-b70a-f76c08c9c9a0",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "www.cloudflare.com",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "chrome"
+          },
+          "reality": {
+            "enabled": true,
+            "public_key": "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY",
+            "short_id": "446efed1ff571486"
+          }
+        }
+      },
+      "raw_config": "vless://07a4351f-f5c8-4739-b70a-f76c08c9c9a0@38.145.220.193:443?security=reality&encryption=none&pbk=vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=446efed1ff571486#YFZ%20590%20%40Outline_Vpn",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "0580932f2252cc8f",
+      "name": "🇺🇸US-45.86.49.9-0185",
+      "protocol": "shadowsocks",
+      "host": "45.86.49.9",
+      "port": 19999,
+      "country_code": "US",
+      "country_name": "United States",
+      "latency_ms": 186,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "45.86.49.9",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.49.9:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.49.9-0185",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "e29be7e89b24bdcb",
+      "name": "🇮🇹IT-202.50.253.18-0238",
+      "protocol": "shadowsocks",
+      "host": "202.50.253.18",
+      "port": 19999,
+      "country_code": "IT",
+      "country_name": "IT",
+      "latency_ms": 190,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "202.50.253.18",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.18:19999#%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.18-0238",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "ff03b1666d137fad",
+      "name": "🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸",
+      "protocol": "vmess",
+      "host": "169.197.142.22",
+      "port": 18000,
+      "country_code": "US",
+      "country_name": "United States",
+      "latency_ms": 192,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vmess",
+        "tag": "proxy",
+        "server": "169.197.142.22",
+        "server_port": 18000,
+        "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+        "security": "auto",
+        "alter_id": 0
+      },
+      "raw_config": "vmess://eyJhZGQiOiIxNjkuMTk3LjE0Mi4yMiIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwibmFtZSI6IlVTIFx1ZDgzY1x1ZGRmYVx1ZDgzY1x1ZGRmOCB8IEBSYXlkaWthbHggfCAyNzg1IiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxODAwMCwic2N5IjpudWxsLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOm51bGwsInRscyI6IiIsInR5cGUiOm51bGwsInYiOm51bGwsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjgifQ==",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "2f8e0c710847cd36",
+      "name": "🇮🇹IT-202.50.253.45-0217",
+      "protocol": "shadowsocks",
+      "host": "202.50.253.45",
+      "port": 19999,
+      "country_code": "IT",
+      "country_name": "IT",
+      "latency_ms": 193,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "202.50.253.45",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.45-0217",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "24df166efd25296f",
+      "name": "🇮🇹IT-202.50.253.119-0250",
+      "protocol": "shadowsocks",
+      "host": "202.50.253.119",
+      "port": 19999,
+      "country_code": "IT",
+      "country_name": "IT",
+      "latency_ms": 194,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "202.50.253.119",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.119:19999#%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.119-0250",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "67ffd71f5b2fad8f",
+      "name": "🇮🇹IT-202.50.253.108-0554",
+      "protocol": "shadowsocks",
+      "host": "202.50.253.108",
+      "port": 2999,
+      "country_code": "IT",
+      "country_name": "IT",
+      "latency_ms": 196,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "202.50.253.108",
+        "server_port": 2999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.108:2999#%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.108-0554",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "4ec9954f48dce700",
+      "name": "✅@vmessprotocol",
+      "protocol": "shadowsocks",
+      "host": "95.155.131.135",
+      "port": 19999,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 198,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "95.155.131.135",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.155.131.135:19999#%E2%9C%85%40vmessprotocol",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "47b219ce11afa70a",
+      "name": "lrnbymaa",
+      "protocol": "shadowsocks",
+      "host": "23.162.152.245",
+      "port": 443,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 199,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "23.162.152.245",
+        "server_port": 443,
+        "method": "chacha20-ietf-poly1305",
+        "password": "ySGkGhr2sKHV"
+      },
+      "raw_config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5U0drR2hyMnNLSFY%3D@23.162.152.245:443#lrnbymaa",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "6ac2f9a22ebeb940",
+      "name": "🇮🇹IT-202.50.253.63-0243",
+      "protocol": "shadowsocks",
+      "host": "202.50.253.63",
+      "port": 19999,
+      "country_code": "IT",
+      "country_name": "IT",
+      "latency_ms": 200,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "202.50.253.63",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999#%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.63-0243",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "08ab8a831a915556",
+      "name": "lrnbymaa",
+      "protocol": "shadowsocks",
+      "host": "81.22.36.18",
+      "port": 19999,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 202,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "81.22.36.18",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@81.22.36.18:19999?udp=1#lrnbymaa",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "9357de77cde8bc8c",
+      "name": "🇪🇸ES-93.177.115.81-0515",
+      "protocol": "shadowsocks",
+      "host": "93.177.115.81",
+      "port": 19999,
+      "country_code": "ES",
+      "country_name": "ES",
+      "latency_ms": 203,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "93.177.115.81",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.81:19999#%F0%9F%87%AA%F0%9F%87%B8ES-93.177.115.81-0515",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "eb6d16818d44fdfc",
+      "name": "🇮🇹IT-202.50.253.18-0630",
+      "protocol": "shadowsocks",
+      "host": "202.50.253.18",
+      "port": 2999,
+      "country_code": "IT",
+      "country_name": "IT",
+      "latency_ms": 204,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "202.50.253.18",
+        "server_port": 2999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.18:2999#%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.18-0630",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "bbce7790f9e727f6",
+      "name": "🇮🇹IT-202.50.253.128-0245",
+      "protocol": "shadowsocks",
+      "host": "202.50.253.128",
+      "port": 19999,
+      "country_code": "IT",
+      "country_name": "IT",
+      "latency_ms": 206,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "202.50.253.128",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.128:19999#%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.128-0245",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "862c90d37d0e9a9b",
+      "name": "United+States",
+      "protocol": "shadowsocks",
+      "host": "198.98.53.130",
+      "port": 443,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 207,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "198.98.53.130",
+        "server_port": 443,
+        "method": "chacha20-ietf-poly1305",
+        "password": "eDfN7SODQceIOmIAbtJJtK"
+      },
+      "raw_config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplRGZON1NPRFFjZUlPbUlBYnRKSnRL@198.98.53.130:443#United+States",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "cc54c336385c76a3",
+      "name": "🇩🇪DE-64.204.147.207-0657",
+      "protocol": "shadowsocks",
+      "host": "64.204.147.207",
+      "port": 19999,
+      "country_code": "DE",
+      "country_name": "Germany",
+      "latency_ms": 208,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "64.204.147.207",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.207:19999#%F0%9F%87%A9%F0%9F%87%AADE-64.204.147.207-0657",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "19641d35e0177829",
+      "name": "@flyv2ray",
+      "protocol": "shadowsocks",
+      "host": "95.155.131.54",
+      "port": 19999,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 209,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "95.155.131.54",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.155.131.54:19999#%40flyv2ray",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "d27cfa103c968d63",
+      "name": "🇬🇧GB-185.176.206.9-0285",
+      "protocol": "shadowsocks",
+      "host": "185.176.206.9",
+      "port": 19999,
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "latency_ms": 209,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "185.176.206.9",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.176.206.9:19999#%F0%9F%87%AC%F0%9F%87%A7GB-185.176.206.9-0285",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "2a40b64f375ccc5a",
+      "name": "🇳🇱NL-108.181.124.226-5756",
+      "protocol": "shadowsocks",
+      "host": "108.181.124.226",
+      "port": 443,
+      "country_code": "NL",
+      "country_name": "Netherlands",
+      "latency_ms": 209,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "108.181.124.226",
+        "server_port": 443,
+        "method": "chacha20-ietf-poly1305",
+        "password": "6daLqV3AjUb3"
+      },
+      "raw_config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2ZGFMcVYzQWpVYjM=@108.181.124.226:443#%F0%9F%87%B3%F0%9F%87%B1NL-108.181.124.226-5756",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "93458647da92dfbd",
+      "name": "🇮🇹IT-202.50.253.81-0215",
+      "protocol": "shadowsocks",
+      "host": "202.50.253.81",
+      "port": 19999,
+      "country_code": "IT",
+      "country_name": "IT",
+      "latency_ms": 209,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "202.50.253.81",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.81:19999#%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.81-0215",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "cc26b699c3ffed88",
+      "name": "🇮🇹IT-202.50.253.36-0274",
+      "protocol": "shadowsocks",
+      "host": "202.50.253.36",
+      "port": 19999,
+      "country_code": "IT",
+      "country_name": "IT",
+      "latency_ms": 211,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "202.50.253.36",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.36:19999#%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.36-0274",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "6527c4698e17ea47",
+      "name": "@V2rayng_Fast",
+      "protocol": "shadowsocks",
+      "host": "185.176.204.18",
+      "port": 19999,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 213,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "185.176.204.18",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@185.176.204.18:19999#%40V2rayng_Fast",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "6a6b2a27e91af5cd",
+      "name": "🇳🇱NL-108.181.122.170-0223",
+      "protocol": "shadowsocks",
+      "host": "108.181.122.170",
+      "port": 443,
+      "country_code": "NL",
+      "country_name": "Netherlands",
+      "latency_ms": 213,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "108.181.122.170",
+        "server_port": 443,
+        "method": "chacha20-ietf-poly1305",
+        "password": "CJmTCCx7Ltud"
+      },
+      "raw_config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpDSm1UQ0N4N0x0dWQ=@108.181.122.170:443#%F0%9F%87%B3%F0%9F%87%B1NL-108.181.122.170-0223",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "ae8a55a396cba22a",
+      "name": "🇺🇸US-40.27.216.45-0663",
+      "protocol": "shadowsocks",
+      "host": "40.27.216.45",
+      "port": 19999,
+      "country_code": "US",
+      "country_name": "United States",
+      "latency_ms": 214,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "40.27.216.45",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@40.27.216.45:19999#%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.45-0663",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "6c22df8b11aeec39",
+      "name": "🇩🇪DE-64.204.147.117-0273",
+      "protocol": "shadowsocks",
+      "host": "64.204.147.117",
+      "port": 19999,
+      "country_code": "DE",
+      "country_name": "Germany",
+      "latency_ms": 214,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "64.204.147.117",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.117:19999#%F0%9F%87%A9%F0%9F%87%AADE-64.204.147.117-0273",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "d13242fb3763bda4",
+      "name": "💠34@oneclickvpnkeys",
+      "protocol": "vless",
+      "host": "72.57.78.170",
+      "port": 443,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 215,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vless",
+        "tag": "proxy",
+        "server": "72.57.78.170",
+        "server_port": 443,
+        "uuid": "30371d35-af2a-4ed4-a7c7-d45a03a37a4d",
+        "tls": {
+          "enabled": true,
+          "server_name": "www.samsung.com",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "chrome"
+          },
+          "reality": {
+            "enabled": true,
+            "public_key": "AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y",
+            "short_id": "fced7dc1d1f38b1e"
+          }
+        }
+      },
+      "raw_config": "vless://30371d35-af2a-4ed4-a7c7-d45a03a37a4d@72.57.78.170:443?encryption=none&fp=&mode=auto&path=%2F_next%2Fstatic%2Fchunks%2Ffca6e13b84a56e74-47a74c7d.js%2F%3FTelegram%E2%80%94V2ray_confiig%E2%80%94V2ray_confiig%E2%80%94V2ray_confiig%E2%80%94V2ray_confiig&pbk=AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y&security=reality&sid=fced7dc1d1f38b1e&sni=www.samsung.com&type=xhttp#%F0%9F%92%A034@oneclickvpnkeys",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "160eeae5a9972ba3",
+      "name": "🇺🇸US-40.27.216.54-1852",
+      "protocol": "shadowsocks",
+      "host": "40.27.216.54",
+      "port": 19999,
+      "country_code": "US",
+      "country_name": "United States",
+      "latency_ms": 215,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "40.27.216.54",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@40.27.216.54:19999#%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.54-1852",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "ddae8334ea67a9e6",
+      "name": "🇩🇪DE-64.204.147.153-0316",
+      "protocol": "shadowsocks",
+      "host": "64.204.147.153",
+      "port": 19999,
+      "country_code": "DE",
+      "country_name": "Germany",
+      "latency_ms": 215,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "64.204.147.153",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.153:19999#%F0%9F%87%A9%F0%9F%87%AADE-64.204.147.153-0316",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "33b9adeb55314330",
+      "name": "🇬🇧GB-82.38.31.187-0202",
+      "protocol": "shadowsocks",
+      "host": "82.38.31.187",
+      "port": 8080,
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "latency_ms": 215,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "mahdibland_ss_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "82.38.31.187",
+        "server_port": 8080,
+        "method": "chacha20-ietf-poly1305",
+        "password": "k1dBOmOB4oqi7Ump37a1bQ"
+      },
+      "raw_config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.187:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.187-0202",
+      "updated_at": "2026-12-19T14:31:33Z"
+    },
+    {
+      "id": "d9d7e0fd9f8c52e1",
+      "name": "Channel : @Daily_Configs",
+      "protocol": "vless",
+      "host": "191.217.215.186",
+      "port": 2053,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 216,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vless",
+        "tag": "proxy",
+        "server": "191.217.215.186",
+        "server_port": 2053,
+        "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "191.217.215.186",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "firefox"
+          }
+        }
+      },
+      "raw_config": "vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.186:2053?encryption=none&flow=xtls-rprx-vision&security=tls&sni=191.217.215.186&fp=firefox&type=tcp&headerType=none#Channel%20%3A%20%40Daily_Configs",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "7391df12a8b64942",
+      "name": "lrnbymaa",
+      "protocol": "shadowsocks",
+      "host": "95.155.131.99",
+      "port": 19999,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 216,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "shadowsocks",
+        "tag": "proxy",
+        "server": "95.155.131.99",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "raw_config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.155.131.99:19999#lrnbymaa",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "feffc0f54fb3261e",
+      "name": "🔰 @prrofile_purple (تلگرام)",
+      "protocol": "vless",
+      "host": "45.145.56.45",
+      "port": 443,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 219,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vless",
+        "tag": "proxy",
+        "server": "45.145.56.45",
+        "server_port": 443,
+        "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
+        "tls": {
+          "enabled": true,
+          "server_name": "45.145.56.78",
+          "alpn": [
+            "http/1.1"
+          ],
+          "utls": {
+            "enabled": true,
+            "fingerprint": "edge"
+          }
+        },
+        "transport": {
+          "type": "grpc",
+          "service_name": "/"
+        }
+      },
+      "raw_config": "vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=edge&type=grpc&allowInsecure=0&sni=45.145.56.78#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "a45104ca44b81738",
+      "name": "Channel : @proxy_kafee",
+      "protocol": "vmess",
+      "host": "95.155.131.114",
+      "port": 11371,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 220,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vmess",
+        "tag": "proxy",
+        "server": "95.155.131.114",
+        "server_port": 11371,
+        "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alter_id": 0,
+        "tls": {
+          "enabled": true,
+          "server_name": "xmfhlpy.com",
+          "insecure": true
+        }
+      },
+      "raw_config": "vmess://eyJhZGQiOiI5NS4xNTUuMTMxLjExNCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJDaGFubmVsIDogQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "d6b1a59e48e3fa40",
+      "name": "⛳40@oneclickvpnkeys",
+      "protocol": "vless",
+      "host": "81.22.36.16",
+      "port": 52014,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 225,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vless",
+        "tag": "proxy",
+        "server": "81.22.36.16",
+        "server_port": 52014,
+        "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "cloudflare.com",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "chrome"
+          },
+          "reality": {
+            "enabled": true,
+            "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+            "short_id": "d4b7e8c1a9f2b3e5"
+          }
+        }
+      },
+      "raw_config": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@81.22.36.16:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%E2%9B%B340@oneclickvpnkeys",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "04f375f7347bda40",
+      "name": "Tel@V2rayng_Fast 🫀",
+      "protocol": "vless",
+      "host": "147.45.61.144",
+      "port": 443,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 226,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vless",
+        "tag": "proxy",
+        "server": "147.45.61.144",
+        "server_port": 443,
+        "uuid": "04812b68-47ad-48ee-b96d-ab9127679634",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "s2.frenchymyrsep.click",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "chrome"
+          },
+          "reality": {
+            "enabled": true,
+            "public_key": "tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs",
+            "short_id": "b725584749527b07"
+          }
+        }
+      },
+      "raw_config": "vless://04812b68-47ad-48ee-b96d-ab9127679634@147.45.61.144:443?security=reality&encryption=none&pbk=tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=s2.frenchymyrsep.click&sid=b725584749527b07#Tel%40V2rayng_Fast%20%F0%9F%AB%80",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "08b355c4f88fd4b8",
+      "name": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@",
+      "protocol": "vless",
+      "host": "79.127.141.110",
+      "port": 52014,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 228,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vless",
+        "tag": "proxy",
+        "server": "79.127.141.110",
+        "server_port": 52014,
+        "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "cloudflare.com",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "random"
+          },
+          "reality": {
+            "enabled": true,
+            "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+            "short_id": "d4b7e8c1a9f2b3e5"
+          }
+        }
+      },
+      "raw_config": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@79.127.141.110:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%DA%A9%D8%A7%D9%86%D8%A7%D9%84%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%DB%8C%20%D9%85%D8%A7%20%F0%9D%99%AB%F0%9D%9F%AE%F0%9D%99%A7%F0%9D%99%96%F0%9D%99%AE%F0%9D%99%89%F0%9D%99%82_%F0%9D%99%88%F0%9D%99%96%F0%9D%99%A9%F0%9D%99%A8%F0%9D%99%AA%F0%9D%99%A7%F0%9D%99%9E%40",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "6fdeaa66f7cd23b4",
+      "name": "🎃95@oneclickvpnkeys",
+      "protocol": "vless",
+      "host": "45.144.112.55",
+      "port": 443,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 231,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vless",
+        "tag": "proxy",
+        "server": "45.144.112.55",
+        "server_port": 443,
+        "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "yahoo.com",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "chrome"
+          },
+          "reality": {
+            "enabled": true,
+            "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
+            "short_id": "c39cc7310a"
+          }
+        }
+      },
+      "raw_config": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@45.144.112.55:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&security=reality&sid=c39cc7310a&sni=yahoo.com&type=tcp#%F0%9F%8E%8395@oneclickvpnkeys",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "62e41eb18046358d",
+      "name": "✅@vmessprotocol",
+      "protocol": "vless",
+      "host": "217.217.212.43",
+      "port": 52014,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 234,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vless",
+        "tag": "proxy",
+        "server": "217.217.212.43",
+        "server_port": 52014,
+        "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "cloudflare.com",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "random"
+          },
+          "reality": {
+            "enabled": true,
+            "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+            "short_id": "d4b7e8c1a9f2b3e5"
+          }
+        }
+      },
+      "raw_config": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@217.217.212.43:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%E2%9C%85%40vmessprotocol",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "f41c25b4faf47dc1",
+      "name": "🇩🇪@FreakConfig",
+      "protocol": "vmess",
+      "host": "217.216.242.6",
+      "port": 11371,
+      "country_code": "DE",
+      "country_name": "Germany",
+      "latency_ms": 236,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vmess",
+        "tag": "proxy",
+        "server": "217.216.242.6",
+        "server_port": 11371,
+        "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alter_id": 0,
+        "tls": {
+          "enabled": true,
+          "server_name": "xmfhlpy.com",
+          "insecure": true
+        }
+      },
+      "raw_config": "vmess://eyJhZGQiOiIyMTcuMjE2LjI0Mi42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6IvCfh6nwn4eqQEZyZWFrQ29uZmlnIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "c505e89a6e5aaf3d",
+      "name": "⛳39@oneclickvpnkeys",
+      "protocol": "vless",
+      "host": "185.164.175.106",
+      "port": 52014,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 236,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vless",
+        "tag": "proxy",
+        "server": "185.164.175.106",
+        "server_port": 52014,
+        "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "cloudflare.com",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "chrome"
+          },
+          "reality": {
+            "enabled": true,
+            "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+            "short_id": "d4b7e8c1a9f2b3e5"
+          }
+        }
+      },
+      "raw_config": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.164.175.106:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%E2%9B%B339@oneclickvpnkeys",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "15385a75352904b8",
+      "name": "@lrnbymaa",
+      "protocol": "vmess",
+      "host": "217.216.246.8",
+      "port": 1270,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 237,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vmess",
+        "tag": "proxy",
+        "server": "217.216.246.8",
+        "server_port": 1270,
+        "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alter_id": 0,
+        "tls": {
+          "enabled": true,
+          "server_name": "xmfhlpy.com",
+          "insecure": true
+        }
+      },
+      "raw_config": "vmess://eyJhZGQiOiIyMTcuMjE2LjI0Ni44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQGxybmJ5bWFhIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "12b1786e98059501",
+      "name": "🚦8@oneclickvpnkeys",
+      "protocol": "vless",
+      "host": "216.106.187.170",
+      "port": 443,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 238,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vless",
+        "tag": "proxy",
+        "server": "216.106.187.170",
+        "server_port": 443,
+        "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
+        "tls": {
+          "enabled": true,
+          "server_name": "kuruish.org",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "chrome"
+          }
+        }
+      },
+      "raw_config": "vless://03fcc618-b93d-6796-6aed-8a38c975d581@216.106.187.170:443?encryption=none&fp=chrome&security=tls&sni=kuruish.org&type=tcp#%F0%9F%9A%A68@oneclickvpnkeys",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "f118d2a6b44f1479",
+      "name": "@FarazV2ray",
+      "protocol": "vmess",
+      "host": "38.110.1.246",
+      "port": 18000,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 243,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vmess",
+        "tag": "proxy",
+        "server": "38.110.1.246",
+        "server_port": 18000,
+        "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+        "security": "auto",
+        "alter_id": 0
+      },
+      "raw_config": "vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IjM4LjExMC4xLjI0NiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiQEZhcmF6VjJyYXkgIiwic2N5IjoiYXV0byIsInNuaSI6IjM4LjExMC4xLjI0NiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "ca7f92fe18d594e5",
+      "name": "@lrnbymaa",
+      "protocol": "vmess",
+      "host": "217.216.243.8",
+      "port": 1270,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 243,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vmess",
+        "tag": "proxy",
+        "server": "217.216.243.8",
+        "server_port": 1270,
+        "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alter_id": 0,
+        "tls": {
+          "enabled": true,
+          "server_name": "xmfhlpy.com",
+          "insecure": true
+        }
+      },
+      "raw_config": "vmess://eyJhZGQiOiIyMTcuMjE2LjI0My44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQGxybmJ5bWFhIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "7f1826dfe3366e7c",
+      "name": "Channel : @Daily_Configs",
+      "protocol": "vmess",
+      "host": "217.217.212.17",
+      "port": 1270,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 244,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vmess",
+        "tag": "proxy",
+        "server": "217.217.212.17",
+        "server_port": 1270,
+        "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alter_id": 0,
+        "tls": {
+          "enabled": true,
+          "server_name": "xmfhlpy.com",
+          "insecure": true
+        }
+      },
+      "raw_config": "vmess://eyJhZGQiOiIyMTcuMjE3LjIxMi4xNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IkNoYW5uZWwgOiBARGFpbHlfQ29uZmlncyAiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "5467e1e78be474ff",
+      "name": "🔺39@oneclickvpnkeys",
+      "protocol": "vless",
+      "host": "217.216.246.7",
+      "port": 52014,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 244,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vless",
+        "tag": "proxy",
+        "server": "217.216.246.7",
+        "server_port": 52014,
+        "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "cloudflare.com",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "chrome"
+          },
+          "reality": {
+            "enabled": true,
+            "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+            "short_id": "d4b7e8c1a9f2b3e5"
+          }
+        }
+      },
+      "raw_config": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@217.216.246.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%94%BA39@oneclickvpnkeys",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "8ee3f02972cec4aa",
+      "name": "@FarazV2ray",
+      "protocol": "vmess",
+      "host": "38.91.107.49",
+      "port": 18000,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 249,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vmess",
+        "tag": "proxy",
+        "server": "38.91.107.49",
+        "server_port": 18000,
+        "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+        "security": "auto",
+        "alter_id": 0
+      },
+      "raw_config": "vmess://eyJhZGQiOiIzOC45MS4xMDcuNDkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiQEZhcmF6VjJyYXkgIiwic2N5IjoiYXV0byIsInNuaSI6IjM4LjkxLjEwNy40OSIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "71ae1e8bd62b5287",
+      "name": "YFZ 806 @Outline_Vpn",
+      "protocol": "vless",
+      "host": "178.208.186.7",
+      "port": 52014,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 251,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vless",
+        "tag": "proxy",
+        "server": "178.208.186.7",
+        "server_port": 52014,
+        "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "cloudflare.com",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "chrome"
+          },
+          "reality": {
+            "enabled": true,
+            "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+            "short_id": "d4b7e8c1a9f2b3e5"
+          }
+        }
+      },
+      "raw_config": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.208.186.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#YFZ%20806%20%40Outline_Vpn",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "5c3f6b63250a34c0",
+      "name": "📤33@oneclickvpnkeys",
+      "protocol": "vless",
+      "host": "91.98.98.152",
+      "port": 443,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 252,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vless",
+        "tag": "proxy",
+        "server": "91.98.98.152",
+        "server_port": 443,
+        "uuid": "e3861ee2-1512-496c-bd5f-c49ca2608776",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "www.asus.com",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "chrome"
+          },
+          "reality": {
+            "enabled": true,
+            "public_key": "GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk",
+            "short_id": "158e0d07275f5969"
+          }
+        }
+      },
+      "raw_config": "vless://e3861ee2-1512-496c-bd5f-c49ca2608776@91.98.98.152:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk&security=reality&sid=158e0d07275f5969&sni=www.asus.com&type=tcp#%F0%9F%93%A433@oneclickvpnkeys",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "503c70e168169926",
+      "name": "سرور رایگان و پرسرعت: v2rayvpno@",
+      "protocol": "vless",
+      "host": "46.62.152.237",
+      "port": 8009,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 254,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vless",
+        "tag": "proxy",
+        "server": "46.62.152.237",
+        "server_port": 8009,
+        "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf",
+        "tls": {
+          "enabled": true,
+          "server_name": "hy.cksurge.ir",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "edge"
+          }
+        }
+      },
+      "raw_config": "vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&encryption=none&headerType=none&fp=edge&type=tcp&sni=hy.cksurge.ir#%D8%B3%D8%B1%D9%88%D8%B1%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D9%88%20%D9%BE%D8%B1%D8%B3%D8%B1%D8%B9%D8%AA%3A%20v2rayvpno%40",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "b41de6a5e1fe2a67",
+      "name": "@Shh_Proxy-New²",
+      "protocol": "vmess",
+      "host": "168.222.66.15",
+      "port": 11371,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 257,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vmess",
+        "tag": "proxy",
+        "server": "168.222.66.15",
+        "server_port": 11371,
+        "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alter_id": 0,
+        "tls": {
+          "enabled": true,
+          "server_name": "xmfhlpy.com",
+          "insecure": true
+        }
+      },
+      "raw_config": "vmess://eyJhZGQiOiIxNjguMjIyLjY2LjE1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6IkBTaGhfUHJveHktTmV3wrIiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "6024dbfca060621a",
+      "name": "YFZ 789 @Outline_Vpn",
+      "protocol": "vmess",
+      "host": "178.208.186.6",
+      "port": 11371,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 263,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vmess",
+        "tag": "proxy",
+        "server": "178.208.186.6",
+        "server_port": 11371,
+        "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alter_id": 0,
+        "tls": {
+          "enabled": true,
+          "server_name": "xmfhlpy.com",
+          "insecure": true
+        }
+      },
+      "raw_config": "vmess://eyJhZGQiOiIxNzguMjA4LjE4Ni42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6IllGWiA3ODkgQE91dGxpbmVfVnBuIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "e430ced048032094",
+      "name": "🇹🇷@FreakConfig",
+      "protocol": "vmess",
+      "host": "168.222.66.17",
+      "port": 1270,
+      "country_code": "TR",
+      "country_name": "Turkey",
+      "latency_ms": 264,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vmess",
+        "tag": "proxy",
+        "server": "168.222.66.17",
+        "server_port": 1270,
+        "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alter_id": 0,
+        "tls": {
+          "enabled": true,
+          "server_name": "xmfhlpy.com",
+          "insecure": true
+        }
+      },
+      "raw_config": "vmess://eyJhZGQiOiIxNjguMjIyLjY2LjE3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoi8J+HufCfh7dARnJlYWtDb25maWciLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "890ef51961e947ff",
+      "name": "YFZ 810 @Outline_Vpn",
+      "protocol": "vmess",
+      "host": "172.111.130.8",
+      "port": 1270,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 269,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vmess",
+        "tag": "proxy",
+        "server": "172.111.130.8",
+        "server_port": 1270,
+        "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alter_id": 0,
+        "tls": {
+          "enabled": true,
+          "server_name": "xmfhlpy.com",
+          "insecure": true
+        }
+      },
+      "raw_config": "vmess://eyJhZGQiOiIxNzIuMTExLjEzMC44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiWUZaIDgxMCBAT3V0bGluZV9WcG4iLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "28c00687ded73a4c",
+      "name": "Channel : @proxy_kafee",
+      "protocol": "vmess",
+      "host": "178.105.180.142",
+      "port": 4443,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": 1233,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "vmess",
+        "tag": "proxy",
+        "server": "178.105.180.142",
+        "server_port": 4443,
+        "uuid": "b99e21ea-def6-4645-ae5b-a304f906f32b",
+        "security": "auto",
+        "alter_id": 0
+      },
+      "raw_config": "vmess://eyJhZGQiOiIxNzguMTA1LjE4MC4xNDIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiYjk5ZTIxZWEtZGVmNi00NjQ1LWFlNWItYTMwNGY5MDZmMzJiIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiI0NDQzIiwicHMiOiJDaGFubmVsIDogQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "aeb3f64910562cb0",
+      "name": "🇸🇬 16@exclavevpn",
+      "protocol": "hysteria2",
+      "host": "66.42.62.253",
+      "port": 443,
+      "country_code": "SG",
+      "country_name": "Singapore",
+      "latency_ms": null,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "hysteria2",
+        "tag": "proxy",
+        "server": "66.42.62.253",
+        "server_port": 443,
+        "password": "lcukeQcjj91y5esgo4RzHjczY4Dv4UJy",
+        "tls": {
+          "enabled": true,
+          "server_name": "www.cloudflare.com",
+          "insecure": true
+        },
+        "obfs": {
+          "type": "salamander",
+          "password": "DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY"
+        }
+      },
+      "raw_config": "hy2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443/?insecure=1&sni=www.cloudflare.com&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY#🇸🇬 16@exclavevpn",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "21af49cb2e5421e9",
+      "name": "🇺🇸139909 | ⚡️Telegram = t.me/SOSkeyNET",
+      "protocol": "hysteria2",
+      "host": "54.213.89.22",
+      "port": 443,
+      "country_code": "US",
+      "country_name": "United States",
+      "latency_ms": null,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "hysteria2",
+        "tag": "proxy",
+        "server": "54.213.89.22",
+        "server_port": 443,
+        "password": "qQe1z5kU8kN6SlKnDt9Ru3Qp",
+        "tls": {
+          "enabled": true,
+          "server_name": "vk.com",
+          "insecure": true
+        }
+      },
+      "raw_config": "hy2://qQe1z5kU8kN6SlKnDt9Ru3Qp@54.213.89.22:443?insecure=1&sni=vk.com&type=tcp&allowInsecure=1&upmbps=10&downmbps=50#🇺🇸139909 | ⚡️Telegram = t.me/SOSkeyNET",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "27e0e8aa4270695f",
+      "name": "🇩🇪15@exclavevpn",
+      "protocol": "hysteria2",
+      "host": "hhhhh.apruxdomain.lol",
+      "port": 443,
+      "country_code": "DE",
+      "country_name": "Germany",
+      "latency_ms": null,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "hysteria2",
+        "tag": "proxy",
+        "server": "hhhhh.apruxdomain.lol",
+        "server_port": 443,
+        "password": "t2lvBYjIC4MotWkAiOwURbQKd25rtE3O",
+        "tls": {
+          "enabled": true,
+          "server_name": "hhhhh.apruxdomain.lol",
+          "insecure": true
+        },
+        "obfs": {
+          "type": "salamander",
+          "password": "qtcRpbf5MPDoZwa2cjpDv5c3"
+        }
+      },
+      "raw_config": "hy2://t2lvBYjIC4MotWkAiOwURbQKd25rtE3O@hhhhh.apruxdomain.lol:443/?insecure=1&sni=hhhhh.apruxdomain.lol&obfs=salamander&obfs-password=qtcRpbf5MPDoZwa2cjpDv5c3#🇩🇪15@exclavevpn",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "b9fe9d8fa750b5b8",
+      "name": "@confiig_hub",
+      "protocol": "hysteria2",
+      "host": "31.76.80.69",
+      "port": 443,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": null,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "hysteria2",
+        "tag": "proxy",
+        "server": "31.76.80.69",
+        "server_port": 443,
+        "password": "6aab8efdf13945829ae3699c342be406",
+        "tls": {
+          "enabled": true,
+          "server_name": "fiproxy1.lockdwn.com"
+        },
+        "obfs": {
+          "type": "salamander",
+          "password": "uw9b2qq5rx"
+        }
+      },
+      "raw_config": "hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?security=tls&obfs=salamander&obfs-password=uw9b2qq5rx&insecure=0&sni=fiproxy1.lockdwn.com#@confiig_hub",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "e77fc933acf0ed4d",
+      "name": "@EXPRESSVPN_420",
+      "protocol": "hysteria2",
+      "host": "128.140.7.223",
+      "port": 30000,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": null,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "hysteria2",
+        "tag": "proxy",
+        "server": "128.140.7.223",
+        "server_port": 30000,
+        "password": "71rv8razg7dylovi",
+        "tls": {
+          "enabled": true,
+          "server_name": "dash.mahdighofran.xyz"
+        },
+        "obfs": {
+          "type": "salamander",
+          "password": "ovhugc2itg9w5jyx"
+        }
+      },
+      "raw_config": "hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&obfs=salamander&obfs-password=ovhugc2itg9w5jyx&insecure=0&sni=dash.mahdighofran.xyz#@EXPRESSVPN_420",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "2485f1bc66bb848c",
+      "name": "@appsooner کانال تلگرام 🕊️",
+      "protocol": "hysteria2",
+      "host": "216.73.157.142",
+      "port": 443,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": null,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "hysteria2",
+        "tag": "proxy",
+        "server": "216.73.157.142",
+        "server_port": 443,
+        "password": "74bec046f0004aa5bc280ecc4ab50465",
+        "tls": {
+          "enabled": true,
+          "server_name": "216.73.157.142"
+        },
+        "obfs": {
+          "type": "salamander",
+          "password": "qrl-03E8Q6JaUlAkOPHXQBwN"
+        }
+      },
+      "raw_config": "hysteria2://74bec046f0004aa5bc280ecc4ab50465@216.73.157.142:443?security=tls&obfs=salamander&obfs-password=qrl-03E8Q6JaUlAkOPHXQBwN&insecure=0&sni=216.73.157.142#@appsooner کانال تلگرام 🕊️",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "18a1f0d3ccc87197",
+      "name": "@OutlineReleasedKey",
+      "protocol": "hysteria2",
+      "host": "38.207.136.9",
+      "port": 443,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": null,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "hysteria2",
+        "tag": "proxy",
+        "server": "38.207.136.9",
+        "server_port": 443,
+        "password": "FuxeHy2_2026Pass",
+        "tls": {
+          "enabled": true,
+          "server_name": "jp.fuxe-source.top",
+          "insecure": true
+        }
+      },
+      "raw_config": "hysteria2://FuxeHy2_2026Pass@38.207.136.9:443?insecure=1&sni=jp.fuxe-source.top#@OutlineReleasedKey",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "a2e658e5d93305a3",
+      "name": "🩵+@Azarakhsh_Proxy+🩷",
+      "protocol": "hysteria2",
+      "host": "179.61.132.96",
+      "port": 8443,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": null,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "hysteria2",
+        "tag": "proxy",
+        "server": "179.61.132.96",
+        "server_port": 8443,
+        "password": "KevinZakarian",
+        "tls": {
+          "enabled": true,
+          "server_name": "179.61.132.96",
+          "insecure": true
+        },
+        "obfs": {
+          "type": "salamander",
+          "password": "KevinZakarian"
+        }
+      },
+      "raw_config": "hysteria2://KevinZakarian@179.61.132.96:8443?security=tls&obfs=salamander&obfs-password=KevinZakarian&insecure=1&sni=179.61.132.96#🩵+@Azarakhsh_Proxy+🩷",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "0b9dc27622ccfc64",
+      "name": "@prrofile_purple | ViP ⚡",
+      "protocol": "hysteria2",
+      "host": "179.61.138.145",
+      "port": 36264,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": null,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "hysteria2",
+        "tag": "proxy",
+        "server": "179.61.138.145",
+        "server_port": 36264,
+        "password": "Telegram",
+        "tls": {
+          "enabled": true,
+          "server_name": "de2.jey.cc.cd"
+        },
+        "obfs": {
+          "type": "salamander",
+          "password": "Telegram@vpnjey"
+        }
+      },
+      "raw_config": "hysteria2://Telegram:vpnjey@179.61.138.145:36264?security=tls&obfs=salamander&obfs-password=Telegram@vpnjey&insecure=0&sni=de2.jey.cc.cd#@prrofile_purple | ViP ⚡",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "5ca0f560ce4df620",
+      "name": "Telegram@vpnjey",
+      "protocol": "hysteria2",
+      "host": "2a0f:5707:aaf1:11a6::1",
+      "port": 36264,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": null,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "hysteria2",
+        "tag": "proxy",
+        "server": "2a0f:5707:aaf1:11a6::1",
+        "server_port": 36264,
+        "password": "VPNJEy",
+        "tls": {
+          "enabled": true,
+          "server_name": "de2.jey.cc.cd",
+          "insecure": true
+        },
+        "obfs": {
+          "type": "salamander",
+          "password": "Telegram@vpnjey"
+        }
+      },
+      "raw_config": "hysteria2://VPNJEy@[2a0f:5707:aaf1:11a6::1]:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram@vpnjey",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "99fe45ecaf347e08",
+      "name": "@VPsave",
+      "protocol": "hysteria2",
+      "host": "48.102.166.185",
+      "port": 443,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": null,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "hysteria2",
+        "tag": "proxy",
+        "server": "48.102.166.185",
+        "server_port": 443,
+        "password": "aa1277571258a76e3274aa6bb30e38aa",
+        "tls": {
+          "enabled": true,
+          "server_name": "48.102.166.185"
+        },
+        "obfs": {
+          "type": "salamander",
+          "password": "da46afcd70aee39439c6bfdafa387235"
+        }
+      },
+      "raw_config": "hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?security=tls&obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235&insecure=0#@VPsave",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "94c26664b700dd71",
+      "name": "@KAFING_2",
+      "protocol": "hysteria2",
+      "host": "181.214.99.162",
+      "port": 35000,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": null,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "hysteria2",
+        "tag": "proxy",
+        "server": "181.214.99.162",
+        "server_port": 35000,
+        "password": "b4bd0613-ff7c-4f2f-954d-185915e6ddad",
+        "tls": {
+          "enabled": true,
+          "server_name": "api.kermanshahi.org",
+          "insecure": true
+        },
+        "obfs": {
+          "type": "salamander",
+          "password": "@JavidnamanIran-Javid-SHAH-KingRezaPahlavi"
+        }
+      },
+      "raw_config": "hysteria2://b4bd0613-ff7c-4f2f-954d-185915e6ddad@181.214.99.162:35000?security=tls&obfs=salamander&obfs-password=@JavidnamanIran-Javid-SHAH-KingRezaPahlavi&insecure=1&sni=api.kermanshahi.org#@KAFING_2",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "22f85e8c445f3dc1",
+      "name": "@KAFING_2",
+      "protocol": "hysteria2",
+      "host": "5.175.249.174",
+      "port": 35000,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": null,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "hysteria2",
+        "tag": "proxy",
+        "server": "5.175.249.174",
+        "server_port": 35000,
+        "password": "b4bd0613-ff7c-4f2f-954d-185915e6ddad",
+        "tls": {
+          "enabled": true,
+          "server_name": "api.kermanshahi.org"
+        },
+        "obfs": {
+          "type": "salamander",
+          "password": "@JavidnamanIran-Javid-SHAH-KingRezaPahlavi"
+        }
+      },
+      "raw_config": "hysteria2://b4bd0613-ff7c-4f2f-954d-185915e6ddad@5.175.249.174:35000?security=tls&obfs=salamander&obfs-password=@JavidnamanIran-Javid-SHAH-KingRezaPahlavi&insecure=0&sni=api.kermanshahi.org#@KAFING_2",
+      "updated_at": "2026-12-19T14:31:32Z"
+    },
+    {
+      "id": "ef38043e2fb665a0",
+      "name": "@confiig_hub",
+      "protocol": "hysteria2",
+      "host": "130.49.161.70",
+      "port": 443,
+      "country_code": "ZZ",
+      "country_name": "Global",
+      "latency_ms": null,
+      "speed_mbps": null,
+      "score": 0,
+      "source": "barryfar_v2ray_sub",
+      "singbox_outbound": {
+        "type": "hysteria2",
+        "tag": "proxy",
+        "server": "130.49.161.70",
+        "server_port": 443,
+        "password": "p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR",
+        "tls": {
+          "enabled": true,
+          "server_name": "hy2.aspidnet.xyz"
+        },
+        "obfs": {
+          "type": "salamander",
+          "password": "rG07s3COMIEvdnQipRyWzx_H_2xygNC3"
+        }
+      },
+      "raw_config": "hysteria2://p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR@130.49.161.70:443?security=tls&obfs=salamander&obfs-password=rG07s3COMIEvdnQipRyWzx_H_2xygNC3&insecure=0&sni=hy2.aspidnet.xyz#@confiig_hub",
+      "updated_at": "2026-12-19T14:31:32Z"
+    }
+  ]
+}

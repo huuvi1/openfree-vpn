@@ -1,0 +1,4 @@
+# OpenFreeVPN Aggregator uses only Python 3.11+ standard library so it runs
+# zero-config on GitHub Actions or any local machine.
+# Optional dev tool for running tests:
+# pytest>=8.0.0

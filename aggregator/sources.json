@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "settings": {
+    "request_timeout_sec": 20,
+    "tcp_check_timeout_sec": 2.5,
+    "max_concurrency": 60,
+    "max_servers_total": 300,
+    "max_per_protocol": 80,
+    "max_per_country_per_protocol": 15
+  },
+  "sources": [
+    {
+      "name": "vpngate_official",
+      "type": "vpngate_csv",
+      "enabled": true,
+      "url": "https://www.vpngate.net/api/iphone/",
+      "notes": "Official University of Tsukuba VPNGate public relay list (OpenVPN)"
+    },
+    {
+      "name": "barryfar_v2ray_sub",
+      "type": "uri_subscription",
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub1.txt",
+      "notes": "Public community V2Ray/Xray/Sing-box mixed URI subscription"
+    },
+    {
+      "name": "ebrasha_free_v2ray",
+      "type": "uri_subscription",
+      "enabled": false,
+      "url": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/main/all_extracted_configs.txt",
+      "notes": "Public extracted VLESS/VMess/Trojan/SS configs (disabled: returned 404)"
+    },
+    {
+      "name": "mahdibland_ss_sub",
+      "type": "uri_subscription",
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge_base64.txt",
+      "notes": "Base64-encoded mixed proxy subscription"
+    },
+    {
+      "name": "custom_wireguard_example",
+      "type": "uri_subscription",
+      "enabled": false,
+      "url": "https://example.com/your-wireguard-feed.txt",
+      "notes": "Enable and replace with your own WireGuard URI feed (wireguard://...)"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+# Signing keys & secrets (NEVER commit!)
+*.jks
+*.keystore
+keystore.properties
+api.env
+*.pem
+*.key
+
+# Private VPN configs & local device exports
+*.conf
+*.ovpn
+
+# Android / Gradle build outputs
+android-app/local.properties
+android-app/.gradle/
+android-app/build/
+android-app/app/build/
+.gradle/
+build/
+*.apk
+*.aab
+
+# Python / OS / IDE
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db

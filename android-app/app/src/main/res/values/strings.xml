@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenFreeVPN</string>
+    <string name="vpn_channel_name">Trạng thái kết nối VPN</string>
+    <string name="vpn_channel_description">Hiển thị trạng thái kết nối và nút ngắt nhanh VPN</string>
+    <string name="vpn_action_disconnect">Ngắt kết nối</string>
+</resources>
