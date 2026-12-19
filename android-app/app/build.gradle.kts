@@ -28,7 +28,7 @@ android {
         buildConfigField(
             "String",
             "DEFAULT_FEED_URL",
-            "\"https://raw.githubusercontent.com/huuvi/openfree-vpn/main/public/servers.json\""
+            "\"https://raw.githubusercontent.com/huuvi1/openfree-vpn/main/public/servers.json\""
         )
 
         // Oracle Singapore WireGuard VPS (non-secret public values + registration API key + TLS cert pin)
