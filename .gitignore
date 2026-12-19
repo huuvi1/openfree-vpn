@@ -10,13 +10,15 @@ api.env
 *.conf
 *.ovpn
 
-# Android / Gradle build outputs
+# Android / Gradle / Desktop build outputs
 android-app/local.properties
 android-app/.gradle/
 android-app/build/
 android-app/app/build/
 .gradle/
 build/
+dist/
+*.exe
 *.apk
 *.aab
 

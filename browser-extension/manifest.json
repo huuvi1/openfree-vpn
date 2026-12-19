@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "OpenFreeVPN — Multi-Protocol Proxy",
+  "version": "1.0.0",
+  "description": "Kết nối nhanh tới Oracle Singapore WireGuard & danh sách máy chủ VPN sống qua ứng dụng OpenFreeVPN.exe trên Windows.",
+  "permissions": ["proxy", "storage", "alarms"],
+  "host_permissions": ["http://127.0.0.1:17890/*", "https://api.ipify.org/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "OpenFreeVPN",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

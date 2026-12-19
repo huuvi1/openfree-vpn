@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <title>OpenFreeVPN</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="header">
+    <div class="brand">🛡 OpenFreeVPN</div>
+    <span id="statusPill" class="pill off">OFF</span>
+  </div>
+
+  <div id="offlineNotice" class="notice hidden">
+    Chưa thấy <b>OpenFreeVPN.exe</b> chạy trên máy.<br />
+    Hãy mở <code>OpenFreeVPN.exe</code> rồi nhấn <b>Thử lại</b>.
+    <button id="btnRetry" class="sec small">Thử lại</button>
+  </div>
+
+  <div id="mainUI">
+    <button id="btnPower" class="power off">⏻</button>
+    <div id="statusText" class="status-text">Chưa kết nối</div>
+
+    <select id="serverSelect"></select>
+
+    <div class="row">
+      <button id="btnPrune" class="sec">Test &amp; Lọc</button>
+      <button id="btnIp" class="sec">Kiểm tra IP</button>
+    </div>
+
+    <div id="infoBox" class="info"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
